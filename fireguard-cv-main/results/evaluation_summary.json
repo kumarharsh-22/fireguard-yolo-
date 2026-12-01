@@ -1,0 +1,23 @@
+{
+  "split": "test",
+  "overall": {
+    "precision": 0.6282,
+    "recall": 0.5608,
+    "mAP_50": 0.6008,
+    "mAP_50_95": 0.3133
+  },
+  "classes": {
+    "smoke": {
+      "precision": 0.6497,
+      "recall": 0.5991,
+      "mAP_50": 0.6328,
+      "mAP_50_95": 0.3435
+    },
+    "fire": {
+      "precision": 0.6067,
+      "recall": 0.5225,
+      "mAP_50": 0.5689,
+      "mAP_50_95": 0.2831
+    }
+  }
+}

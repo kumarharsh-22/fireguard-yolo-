@@ -1,0 +1,47 @@
+{
+  "dataset_statistics": {
+    "total_images": 21527,
+    "splits": {
+      "train": 14122,
+      "val": 3099,
+      "test": 4306
+    },
+    "categories": {
+      "Only Fire": 1164,
+      "Only Smoke": 5867,
+      "Fire & Smoke": 4658,
+      "None (Clean)": 9838
+    },
+    "bounding_boxes": {
+      "fire": 14692,
+      "smoke": 11865
+    },
+    "missing_labels": 0,
+    "corrupted_images": 0,
+    "invalid_boxes": 0
+  },
+  "overall_evaluation": {
+    "test_images": 4306,
+    "precision": 62.82,
+    "recall": 56.08,
+    "f1_score": 59.26,
+    "map_50": 60.08,
+    "map_50_95": 31.33
+  },
+  "class_breakdown": {
+    "smoke": {
+      "precision": 64.97,
+      "recall": 59.91,
+      "f1_score": 62.34,
+      "map_50": 63.28,
+      "map_50_95": 34.35
+    },
+    "fire": {
+      "precision": 60.67,
+      "recall": 52.25,
+      "f1_score": 56.15,
+      "map_50": 56.89,
+      "map_50_95": 28.31
+    }
+  }
+}

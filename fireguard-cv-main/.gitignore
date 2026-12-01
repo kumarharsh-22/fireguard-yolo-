@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+
+# PyTorch & YOLO
+runs/
+*.pt
+!models/best.pt
+.ultralytics/
+
+# Dataset archives
+*.zip
+*.tar.gz
+*.rar
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Raw extracted dataset folders
+raw_dataset/
+raw_dfire_repo/
+*.log
+
+# Training & validation datasets (exclude bulk images to keep git repo lightweight)
+dataset/images/train/
+dataset/images/val/
+dataset/labels/
+dataset/images/test/*
+!dataset/images/test/AoF07793.jpg
+!dataset/images/test/AoF07798.jpg
+!dataset/images/test/AoF07810.jpg
+!dataset/images/test/AoF07834.jpg
+!dataset/images/test/AoF07840.jpg
+!dataset/images/test/AoF07847.jpg
+!dataset/images/test/AoF08106.jpg
+!dataset/images/test/AoF08206.jpg
+!dataset/images/test/AoF08225.jpg
+!dataset/images/test/AoF08232.jpg
+!dataset/images/test/AoF08359.jpg
+!dataset/images/test/AoF08370.jpg
+!dataset/images/test/AoF06723.jpg
+!dataset/images/test/AoF06724.jpg
+!dataset/images/test/AoF06725.jpg
+!dataset/images/test/AoF06726.jpg

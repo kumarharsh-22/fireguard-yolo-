@@ -1,0 +1,8 @@
+path: D:/Computer vision project/dataset
+train: images/train
+val: images/val
+test: images/test
+nc: 2
+names:
+  0: smoke
+  1: fire

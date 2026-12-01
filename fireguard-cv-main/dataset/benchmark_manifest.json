@@ -1,0 +1,146 @@
+[
+  {
+    "filename": "AoF07793.jpg",
+    "category": "Fire",
+    "display_label": "Fire - AoF07793.jpg",
+    "label_count": 1,
+    "detections": 1,
+    "top_confidence": 0.74,
+    "detection_desc": "Fire"
+  },
+  {
+    "filename": "AoF07798.jpg",
+    "category": "Fire",
+    "display_label": "Fire - AoF07798.jpg",
+    "label_count": 1,
+    "detections": 1,
+    "top_confidence": 0.737,
+    "detection_desc": "Fire"
+  },
+  {
+    "filename": "AoF07810.jpg",
+    "category": "Fire",
+    "display_label": "Fire - AoF07810.jpg",
+    "label_count": 1,
+    "detections": 1,
+    "top_confidence": 0.799,
+    "detection_desc": "Fire"
+  },
+  {
+    "filename": "AoF07834.jpg",
+    "category": "Fire",
+    "display_label": "Fire - AoF07834.jpg",
+    "label_count": 3,
+    "detections": 3,
+    "top_confidence": 0.706,
+    "detection_desc": "Fire"
+  },
+  {
+    "filename": "AoF07840.jpg",
+    "category": "Fire",
+    "display_label": "Fire - AoF07840.jpg",
+    "label_count": 2,
+    "detections": 2,
+    "top_confidence": 0.658,
+    "detection_desc": "Fire"
+  },
+  {
+    "filename": "AoF07847.jpg",
+    "category": "Fire",
+    "display_label": "Fire - AoF07847.jpg",
+    "label_count": 1,
+    "detections": 3,
+    "top_confidence": 0.571,
+    "detection_desc": "Fire"
+  },
+  {
+    "filename": "AoF08106.jpg",
+    "category": "Smoke",
+    "display_label": "Smoke - AoF08106.jpg",
+    "label_count": 1,
+    "detections": 1,
+    "top_confidence": 0.5,
+    "detection_desc": "Smoke"
+  },
+  {
+    "filename": "AoF08206.jpg",
+    "category": "Smoke",
+    "display_label": "Smoke - AoF08206.jpg",
+    "label_count": 1,
+    "detections": 1,
+    "top_confidence": 0.614,
+    "detection_desc": "Smoke"
+  },
+  {
+    "filename": "AoF08225.jpg",
+    "category": "Smoke",
+    "display_label": "Smoke - AoF08225.jpg",
+    "label_count": 1,
+    "detections": 1,
+    "top_confidence": 0.575,
+    "detection_desc": "Smoke"
+  },
+  {
+    "filename": "AoF08232.jpg",
+    "category": "Smoke",
+    "display_label": "Smoke - AoF08232.jpg",
+    "label_count": 1,
+    "detections": 1,
+    "top_confidence": 0.499,
+    "detection_desc": "Smoke"
+  },
+  {
+    "filename": "AoF08359.jpg",
+    "category": "Smoke",
+    "display_label": "Smoke - AoF08359.jpg",
+    "label_count": 1,
+    "detections": 1,
+    "top_confidence": 0.605,
+    "detection_desc": "Smoke"
+  },
+  {
+    "filename": "AoF08370.jpg",
+    "category": "Smoke",
+    "display_label": "Smoke - AoF08370.jpg",
+    "label_count": 1,
+    "detections": 1,
+    "top_confidence": 0.453,
+    "detection_desc": "Smoke"
+  },
+  {
+    "filename": "AoF06723.jpg",
+    "category": "No Fire",
+    "display_label": "No Fire - AoF06723.jpg",
+    "label_count": 0,
+    "detections": 0,
+    "top_confidence": 0.0,
+    "detection_desc": "Clean (0 dets)"
+  },
+  {
+    "filename": "AoF06724.jpg",
+    "category": "No Fire",
+    "display_label": "No Fire - AoF06724.jpg",
+    "label_count": 0,
+    "detections": 0,
+    "top_confidence": 0.0,
+    "detection_desc": "Clean (0 dets)"
+  },
+  {
+    "filename": "AoF06725.jpg",
+    "category": "No Fire",
+    "display_label": "No Fire - AoF06725.jpg",
+    "label_count": 0,
+    "detections": 0,
+    "top_confidence": 0.0,
+    "detection_desc": "Clean (0 dets)"
+  },
+  {
+    "filename": "AoF06726.jpg",
+    "category": "No Fire",
+    "display_label": "No Fire - AoF06726.jpg",
+    "label_count": 0,
+    "detections": 0,
+    "top_confidence": 0.0,
+    "detection_desc": "Clean (0 dets)"
+  }
+]

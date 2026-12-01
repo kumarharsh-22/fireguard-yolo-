@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.git/
+.gitignore
+runs/
+raw_dataset/
+raw_dfire_repo/
+*.log
+*.zip
+.ultralytics/
+dataset/images/train/
+dataset/images/val/
+dataset/labels/

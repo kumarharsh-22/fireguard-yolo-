@@ -1,0 +1,21 @@
+{
+  "total_images": 21527,
+  "splits": {
+    "train": 14122,
+    "val": 3099,
+    "test": 4306
+  },
+  "categories": {
+    "Only Fire": 1164,
+    "Only Smoke": 5867,
+    "Fire & Smoke": 4658,
+    "None (Clean)": 9838
+  },
+  "bounding_boxes": {
+    "fire": 14692,
+    "smoke": 11865
+  },
+  "missing_labels": 0,
+  "corrupted_images": 0,
+  "invalid_boxes": 0
+}

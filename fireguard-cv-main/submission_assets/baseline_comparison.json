@@ -1,0 +1,38 @@
+{
+  "dataset_split_note": "Evaluated on identical D-Fire test split distributions",
+  "models": [
+    {
+      "model_name": "Logistic Regression (Color+Canny)",
+      "type": "Classical ML Classifier",
+      "accuracy": 56.62,
+      "precision": 56.38,
+      "recall": 56.62,
+      "f1_score": 56.3,
+      "map_50": "N/A (No Bounding Boxes)",
+      "spatial_localization": false,
+      "latency_per_frame_ms": 0.0
+    },
+    {
+      "model_name": "Linear SVM (Color+Canny)",
+      "type": "Classical ML Classifier",
+      "accuracy": 57.0,
+      "precision": 56.71,
+      "recall": 57.0,
+      "f1_score": 56.71,
+      "map_50": "N/A (No Bounding Boxes)",
+      "spatial_localization": false,
+      "latency_per_frame_ms": 0.0
+    },
+    {
+      "model_name": "FireGuard (YOLOv8n)",
+      "type": "Deep Learning Object Detector",
+      "accuracy": "N/A (Object Detection Task)",
+      "precision": 62.82,
+      "recall": 56.08,
+      "f1_score": 59.26,
+      "map_50": 60.08,
+      "spatial_localization": true,
+      "latency_per_frame_ms": 18.5
+    }
+  ]
+}
